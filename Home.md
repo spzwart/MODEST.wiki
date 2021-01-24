@@ -5,3 +5,5 @@ MODEST is a loosely knit initiative of groups working in stellar dynamics, stell
 
 * [Primers and educational texts](primers.md)
 * [Conferences and workshops](conferences.md)
+* [Initiatives and activities](initiatives.md)
+* [movies and animations](movies.md)
