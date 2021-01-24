@@ -1,2 +1,2 @@
-#Welcome to the information page on MOdeling and Observing Dense STellar systems
+# Welcome to the information page on MOdeling and Observing Dense STellar systems
 -------------------------
